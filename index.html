@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Modernisation, Software Engineering & AI Consulting | CloudWhiz</title>
+    <meta name="description"
+        content="CloudWhiz is a technology consulting and engineering partner specialising in cloud modernisation, software engineering, data and AI adoption for enterprise and regulated organisations.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="logo" aria-label="CloudWhiz Homepage">
+                <img src="assets/logo.svg" alt="CloudWhiz Logo">
+            </a>
+            <button class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="/" class="active">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+                <a href="contact-us.html" class="btn btn-primary">Start a conversation <svg width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-content">
+                <div class="eyebrow-pill">
+                    <span class="pulse-dot"></span>
+                    <span>Architecture-Led Engineering Practice</span>
+                </div>
+                <h1>We modernise legacy platforms into cloud-native systems that scale.</h1>
+                <p>CloudWhiz is a technology consulting and engineering partner specialising in cloud transformation,
+                    software engineering, AI adoption and data modernisation &mdash; for organisations whose technology
+                    estate needs to evolve without stopping.</p>
+                <div class="hero-actions">
+                    <a href="contact-us.html" class="btn btn-primary">
+                        Start a conversation
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="projects.html" class="btn btn-secondary">
+                        View our work
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <polyline points="9 12 11 14 15 10"></polyline>
+                        </svg>
+                        <span class="trust-item-text">Named Architecture<br>Accountability</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                        <span class="trust-item-text">Zero-Loss Migration<br>Execution</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                        <span class="trust-item-text">Regulated & High-Scale<br>Environments</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <!-- Custom Modernisation Technical Ecosystem SVG Diagram -->
+                <svg class="hero-diagram-svg" viewBox="0 0 540 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#112E3D" />
+                            <stop offset="100%" stop-color="#081720" />
+                        </linearGradient>
+                        <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#FFA509" />
+                            <stop offset="100%" stop-color="#E59400" />
+                        </linearGradient>
+                        <filter id="glowEffect" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="3" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                    </defs>
+
+                    <!-- Background Grid Motif -->
+                    <g opacity="0.4">
+                        <line x1="20" y1="40" x2="520" y2="40" stroke="#CBD5E1" stroke-width="1"
+                            stroke-dasharray="4,4" />
+                        <line x1="20" y1="120" x2="520" y2="120" stroke="#CBD5E1" stroke-width="1"
+                            stroke-dasharray="4,4" />
+                        <line x1="20" y1="200" x2="520" y2="200" stroke="#CBD5E1" stroke-width="1"
+                            stroke-dasharray="4,4" />
+                        <line x1="20" y1="280" x2="520" y2="280" stroke="#CBD5E1" stroke-width="1"
+                            stroke-dasharray="4,4" />
+                        <line x1="20" y1="360" x2="520" y2="360" stroke="#CBD5E1" stroke-width="1"
+                            stroke-dasharray="4,4" />
+                    </g>
+
+                    <!-- LEFT ZONE: LEGACY ESTATE -->
+                    <g transform="translate(24, 60)">
+                        <rect x="0" y="0" width="130" height="280" rx="10" fill="#F8FAFC" stroke="#CBD5E1"
+                            stroke-width="1.5" />
+                        <rect x="10" y="10" width="110" height="24" rx="4" fill="#E2E8F0" />
+                        <text x="65" y="26" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif" font-size="9"
+                            font-weight="700" text-anchor="middle" letter-spacing="0.05em">LEGACY ESTATE</text>
+
+                        <!-- Legacy Mainframe / Monolith Box -->
+                        <rect x="12" y="44" width="106" height="60" rx="6" fill="#FFFFFF" stroke="#94A3B8"
+                            stroke-width="1" />
+                        <circle cx="26" cy="58" r="4" fill="#94A3B8" />
+                        <text x="36" y="61" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif" font-size="10"
+                            font-weight="700">Monolith Core</text>
+                        <text x="18" y="80" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">On-Prem
+                            Application</text>
+                        <text x="18" y="94" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">Tight
+                            Coupling</text>
+
+                        <!-- Legacy Data Store Box -->
+                        <rect x="12" y="116" width="106" height="60" rx="6" fill="#FFFFFF" stroke="#94A3B8"
+                            stroke-width="1" />
+                        <circle cx="26" cy="130" r="4" fill="#94A3B8" />
+                        <text x="36" y="133" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif" font-size="10"
+                            font-weight="700">Legacy DB / DB2</text>
+                        <text x="18" y="152" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">Relational
+                            Store</text>
+                        <text x="18" y="166" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">Schema
+                            Bottleneck</text>
+
+                        <!-- Legacy SOAP / Batch -->
+                        <rect x="12" y="188" width="106" height="60" rx="6" fill="#FFFFFF" stroke="#94A3B8"
+                            stroke-width="1" />
+                        <circle cx="26" cy="202" r="4" fill="#94A3B8" />
+                        <text x="36" y="205" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif" font-size="10"
+                            font-weight="700">SOAP / Batch</text>
+                        <text x="18" y="224" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">Manual File
+                            Routes</text>
+                        <text x="18" y="238" fill="#64748B" font-family="'Inter', sans-serif" font-size="8">High
+                            Latency</text>
+
+                        <text x="65" y="268" fill="#E65100" font-family="'Plus Jakarta Sans', sans-serif"
+                            font-size="8.5" font-weight="700" text-anchor="middle">REFACTOR ZONE</text>
+                    </g>
+
+                    <!-- CONNECTING FLOW LINES (ANIMATED) -->
+                    <!-- Line 1: Monolith -> Kafka Event Bridge -->
+                    <path d="M154 134 C190 134, 190 150, 220 150" stroke="#FFA509" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+                    <!-- Line 2: Legacy DB -> Zero-Loss Validation -->
+                    <path d="M154 206 C190 206, 190 200, 220 200" stroke="#112E3D" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+                    <!-- Line 3: SOAP -> REST Migration -->
+                    <path d="M154 278 C190 278, 190 250, 220 250" stroke="#FFA509" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+
+                    <!-- CENTER ZONE: MODERNISATION & EVENT PIPELINE -->
+                    <g transform="translate(220, 90)">
+                        <rect x="0" y="0" width="100" height="220" rx="10" fill="#112E3D" stroke="#FFA509"
+                            stroke-width="1.5" filter="url(#glowEffect)" />
+
+                        <text x="50" y="24" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5"
+                            font-weight="800" text-anchor="middle" letter-spacing="0.08em">MODERNISATION</text>
+                        <text x="50" y="36" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5"
+                            text-anchor="middle">EVENT PIPELINE</text>
+
+                        <!-- Kafka Streaming Hub -->
+                        <g transform="translate(10, 48)">
+                            <rect x="0" y="0" width="80" height="42" rx="6" fill="#173B4D" stroke="#FFA509"
+                                stroke-width="1" />
+                            <text x="40" y="16" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="8" font-weight="700" text-anchor="middle">Kafka Event Bus</text>
+                            <circle cx="20" cy="28" r="4" fill="#FFA509" class="anim-pulse-node" />
+                            <circle cx="40" cy="28" r="4" fill="#FFFFFF" />
+                            <circle cx="60" cy="28" r="4" fill="#FFA509" class="anim-pulse-node" />
+                        </g>
+
+                        <!-- Schema Validation / CQRS -->
+                        <g transform="translate(10, 100)">
+                            <rect x="0" y="0" width="80" height="42" rx="6" fill="#173B4D" stroke="#204C62"
+                                stroke-width="1" />
+                            <text x="40" y="16" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="8" font-weight="700" text-anchor="middle">CQRS / Sourcing</text>
+                            <text x="40" y="30" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="7"
+                                text-anchor="middle">Zero-Loss Sync</text>
+                        </g>
+
+                        <!-- Automated Workflow Bridge -->
+                        <g transform="translate(10, 152)">
+                            <rect x="0" y="0" width="80" height="42" rx="6" fill="#173B4D" stroke="#204C62"
+                                stroke-width="1" />
+                            <text x="40" y="16" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="8" font-weight="700" text-anchor="middle">API Gateway</text>
+                            <text x="40" y="30" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="7"
+                                text-anchor="middle">REST / GraphQL</text>
+                        </g>
+                    </g>
+
+                    <!-- CONNECTING FLOW LINES: CENTER TO RIGHT -->
+                    <path d="M320 160 C345 160, 345 120, 370 120" stroke="#FFA509" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+                    <path d="M320 200 C345 200, 345 200, 370 200" stroke="#112E3D" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+                    <path d="M320 240 C345 240, 345 280, 370 280" stroke="#FFA509" stroke-width="2" fill="none"
+                        class="anim-flow-line" />
+
+                    <!-- RIGHT ZONE: CLOUD, DATA & AI ARCHITECTURE -->
+                    <g transform="translate(370, 40)">
+                        <rect x="0" y="0" width="146" height="320" rx="12" fill="#FFFFFF" stroke="#112E3D"
+                            stroke-width="2" />
+                        <rect x="10" y="10" width="126" height="24" rx="4" fill="#112E3D" />
+                        <text x="73" y="26" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="9"
+                            font-weight="700" text-anchor="middle" letter-spacing="0.05em">CLOUD & AI PLATFORM</text>
+
+                        <!-- Microservices Mesh Node -->
+                        <g transform="translate(10, 44)">
+                            <rect x="0" y="0" width="126" height="54" rx="6" fill="#F8FAFC" stroke="#E2E8F0"
+                                stroke-width="1" />
+                            <circle cx="16" cy="16" r="4" fill="#FFA509" />
+                            <text x="26" y="19" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="9.5" font-weight="700">Microservices Mesh</text>
+                            <text x="12" y="34" fill="#64748B" font-family="'Inter', sans-serif" font-size="7.5">AWS
+                                Lambda / Docker</text>
+                            <text x="12" y="46" fill="#64748B" font-family="'Inter', sans-serif"
+                                font-size="7.5">Multi-Account Topology</text>
+                        </g>
+
+                        <!-- Distributed NoSQL Store -->
+                        <g transform="translate(10, 106)">
+                            <rect x="0" y="0" width="126" height="54" rx="6" fill="#F8FAFC" stroke="#E2E8F0"
+                                stroke-width="1" />
+                            <circle cx="16" cy="16" r="4" fill="#FFA509" />
+                            <text x="26" y="19" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="9.5" font-weight="700">Modern Data Estate</text>
+                            <text x="12" y="34" fill="#64748B" font-family="'Inter', sans-serif" font-size="7.5">MongoDB
+                                & DynamoDB</text>
+                            <text x="12" y="46" fill="#64748B" font-family="'Inter', sans-serif"
+                                font-size="7.5">Real-Time Event Streams</text>
+                        </g>
+
+                        <!-- OKTA Security & IAM -->
+                        <g transform="translate(10, 168)">
+                            <rect x="0" y="0" width="126" height="54" rx="6" fill="#F8FAFC" stroke="#E2E8F0"
+                                stroke-width="1" />
+                            <circle cx="16" cy="16" r="4" fill="#FFA509" />
+                            <text x="26" y="19" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="9.5" font-weight="700">OKTA & Zero-Trust</text>
+                            <text x="12" y="34" fill="#64748B" font-family="'Inter', sans-serif"
+                                font-size="7.5">Dual-Account IAM</text>
+                            <text x="12" y="46" fill="#64748B" font-family="'Inter', sans-serif"
+                                font-size="7.5">Service-to-Service RBAC</text>
+                        </g>
+
+                        <!-- AI & Applied ML Layer -->
+                        <g transform="translate(10, 230)">
+                            <rect x="0" y="0" width="126" height="54" rx="6" fill="#FFF9ED" stroke="#FFA509"
+                                stroke-width="1.5" />
+                            <circle cx="16" cy="16" r="4" fill="#FFA509" class="anim-pulse-node" />
+                            <text x="26" y="19" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif"
+                                font-size="9.5" font-weight="800">AI / ML Intelligence</text>
+                            <text x="12" y="34" fill="#B46E00" font-family="'Inter', sans-serif" font-size="7.5">Applied
+                                ML & Tooling</text>
+                            <text x="12" y="46" fill="#B46E00" font-family="'Inter', sans-serif"
+                                font-size="7.5">TensorFlow & Claude Code</text>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Homepage Editorial Introduction -->
+        <section class="editorial-intro">
+            <div class="container">
+                <div class="editorial-grid">
+                    <div>
+                        <span class="eyebrow" style="color: var(--primary-orange);">Direct Technical Ownership</span>
+                        <div class="editorial-statement">
+                            Accountable architecture from <span>day zero</span> to production.
+                        </div>
+                    </div>
+                    <div>
+                        <p class="editorial-description">
+                            CloudWhiz works with organisations that need to modernise how their technology is built, run
+                            and secured &mdash; decomposing monoliths into event-driven microservices, migrating legacy
+                            data estates to the cloud, and introducing AI where it genuinely improves how engineering
+                            teams work. Our engagements are led by architects who remain accountable for the technical
+                            outcome from design through to production.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Capabilities -->
+        <section class="container">
+            <div class="section-header">
+                <span class="eyebrow">Core Capabilities</span>
+                <h2>Specialised capability across the full modernisation lifecycle.</h2>
+                <p>Delivered by senior practitioners with direct experience in high-stakes, regulated enterprise
+                    systems.</p>
+            </div>
+
+            <div class="grid-4 mb-3">
+                <!-- Capability 1 -->
+                <div class="capability-card">
+                    <div class="capability-card-header">
+                        <div class="capability-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                        </div>
+                        <span class="capability-num">01</span>
+                    </div>
+                    <h3>Cloud & Application Modernisation</h3>
+                    <p>Decomposing legacy monoliths into cloud-native, event-driven microservices designed for elastic
+                        scale and independent deployment.</p>
+                    <a href="services.html" class="card-link">Explore service <svg width="16" height="16"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></a>
+                </div>
+
+                <!-- Capability 2 -->
+                <div class="capability-card">
+                    <div class="capability-card-header">
+                        <div class="capability-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <span class="capability-num">02</span>
+                    </div>
+                    <h3>Software Engineering</h3>
+                    <p>Enterprise-grade Java, Python and TypeScript engineering across the full delivery lifecycle, with
+                        maintainability built into the core.</p>
+                    <a href="services.html" class="card-link">Explore service <svg width="16" height="16"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></a>
+                </div>
+
+                <!-- Capability 3 -->
+                <div class="capability-card">
+                    <div class="capability-card-header">
+                        <div class="capability-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path
+                                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="capability-num">03</span>
+                    </div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Practical AI adoption &mdash; engineering tooling, applied ML, and the evidence-backed business
+                        case to support production sustainability.</p>
+                    <a href="services.html" class="card-link">Explore service <svg width="16" height="16"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></a>
+                </div>
+
+                <!-- Capability 4 -->
+                <div class="capability-card">
+                    <div class="capability-card-header">
+                        <div class="capability-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </div>
+                        <span class="capability-num">04</span>
+                    </div>
+                    <h3>Data & Integration</h3>
+                    <p>Zero-loss migration between legacy and modern data platforms, and the resilient Kafka integration
+                        layer that connects them.</p>
+                    <a href="services.html" class="card-link">Explore service <svg width="16" height="16"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why CloudWhiz — Editorial Layout -->
+        <section class="section-dark why-section">
+            <div class="container">
+                <div class="why-hero-statement">
+                    <span class="eyebrow" style="color: var(--primary-orange);">The CloudWhiz Difference</span>
+                    <h3>Architecture doesn't stop at the diagram.</h3>
+                    <p>Too many consulting programmes fail when slide decks meet real production traffic. We bridge the
+                        gap with hands-on senior technical leadership from initial assessment through to cutover.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="why-num">01</div>
+                        <h4>Architecture-first delivery</h4>
+                        <p>Every engagement has a named architecture and design authority accountable for the outcome,
+                            not a rotating cast of consultants.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-num">02</div>
+                        <h4>Proven in regulated, high-scale environments</h4>
+                        <p>Insurance, government, payments and consumer platforms processing millions of transactions
+                            &mdash; domains with no tolerance for guesswork.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-num">03</div>
+                        <h4>Modernisation without disruption</h4>
+                        <p>Legacy-to-cloud migrations designed around zero data loss and continuous live operation.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-num">04</div>
+                        <h4>AI adopted through engineering, not announcements</h4>
+                        <p>AI tooling and applied ML are evaluated, piloted and integrated into delivery workflows the
+                            same way any engineering capability is &mdash; with evidence and measurable outcomes.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-num">05</div>
+                        <h4>Full-stack technical depth</h4>
+                        <p>From event streaming and identity architecture to data migration and quality engineering,
+                            capability spans the whole system &mdash; not just the interface layer.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Projects / Case Studies Showcase -->
+        <section class="container">
+            <div class="section-header">
+                <span class="eyebrow">Case Studies &amp; Outcomes</span>
+                <h2>Delivered systems in production.</h2>
+                <p>Anonymised case studies from high-consequence, high-scale environments where engineering
+                    reliability is a commercial and operational requirement.</p>
+            </div>
+
+            <!-- Featured Project 1 -->
+            <div class="project-card">
+                <div class="project-grid">
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-pill">Project 01</span>
+                            <span class="project-industry">Insurance &mdash; Policy & Claims</span>
+                        </div>
+                        <h3>Enterprise Insurance Document Management Platform</h3>
+
+                        <div class="project-stat-badge">
+                            <div class="project-stat-num">1st</div>
+                            <div class="project-stat-label">Delivered workstream to reach production in wider
+                                modernisation programme</div>
+                        </div>
+
+                        <p>A greenfield, cloud-native document management platform built on a Kafka event backbone with
+                            a secure dual-account AWS access model &mdash; delivered end to end and now in active
+                            extension.</p>
+
+                        <div class="tech-chips">
+                            <span class="tech-chip">AWS Dual-Account</span>
+                            <span class="tech-chip">Kafka Backbone</span>
+                            <span class="tech-chip">MongoDB Migration</span>
+                            <span class="tech-chip">OKTA IAM</span>
+                            <span class="tech-chip">React / CloudFront</span>
+                        </div>
+
+                        <a href="projects.html" class="btn btn-secondary">Read full case study <svg width="16"
+                                height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-visual-card">
+                            <!-- Technical SVG Architecture Visual -->
+                            <svg width="100%" height="220" viewBox="0 0 320 220" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="10" width="300" height="200" rx="8" fill="#FFFFFF" stroke="#CBD5E1"
+                                    stroke-width="1.5" />
+                                <rect x="20" y="20" width="130" height="40" rx="4" fill="#112E3D" />
+                                <text x="85" y="44" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="9" font-weight="700" text-anchor="middle">Internal Account (VPC)</text>
+                                <rect x="170" y="20" width="130" height="40" rx="4" fill="#112E3D" />
+                                <text x="235" y="44" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="9" font-weight="700" text-anchor="middle">External Account (OKTA)</text>
+
+                                <path d="M85 60 L85 90 L160 90 L160 110" stroke="#FFA509" stroke-width="2"
+                                    stroke-dasharray="4,4" />
+                                <path d="M235 60 L235 90 L160 90" stroke="#FFA509" stroke-width="2"
+                                    stroke-dasharray="4,4" />
+
+                                <rect x="100" y="110" width="120" height="38" rx="6" fill="#173B4D" stroke="#FFA509"
+                                    stroke-width="1" />
+                                <text x="160" y="133" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="9" font-weight="700" text-anchor="middle">Kafka Event Backbone</text>
+
+                                <path d="M160 148 L160 170" stroke="#112E3D" stroke-width="2" />
+
+                                <rect x="60" y="170" width="200" height="30" rx="4" fill="#F1F5F9" stroke="#94A3B8"
+                                    stroke-width="1" />
+                                <text x="160" y="189" fill="#112E3D" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="8.5" font-weight="600" text-anchor="middle">MongoDB & S3 Secure
+                                    Storage</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Project 2 -->
+            <div class="project-card">
+                <div class="project-grid reverse">
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-pill">Project 05</span>
+                            <span class="project-industry">Subscription Renewals at Scale</span>
+                        </div>
+                        <h3>High-Volume Transaction Processing Platform</h3>
+
+                        <div class="project-stat-badge">
+                            <div class="project-stat-num">10x</div>
+                            <div class="project-stat-label">Throughput capacity improvement over legacy scheduler
+                                platform</div>
+                        </div>
+
+                        <p>Re-architecture of a five-million-transaction-per-day renewals platform from a
+                            batch/scheduler-bound model to an elastic event-streaming architecture with real-time
+                            metrics visibility.</p>
+
+                        <div class="tech-chips">
+                            <span class="tech-chip">Kafka Streams</span>
+                            <span class="tech-chip">5M+ Daily Transactions</span>
+                            <span class="tech-chip">Gatling Performance Testing</span>
+                            <span class="tech-chip">Grafana Telemetry</span>
+                        </div>
+
+                        <a href="projects.html" class="btn btn-secondary">Read full case study <svg width="16"
+                                height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                    <div class="project-visual">
+                        <div class="project-visual-card">
+                            <!-- Technical SVG Architecture Visual -->
+                            <svg width="100%" height="220" viewBox="0 0 320 220" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="10" width="300" height="200" rx="8" fill="#FFFFFF" stroke="#CBD5E1"
+                                    stroke-width="1.5" />
+
+                                <rect x="25" y="30" width="110" height="45" rx="6" fill="#F8FAFC" stroke="#94A3B8"
+                                    stroke-dasharray="3,3" />
+                                <text x="80" y="50" fill="#64748B" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="8.5" font-weight="700" text-anchor="middle">Legacy Scheduler</text>
+                                <text x="80" y="64" fill="#E65100" font-family="'Inter', sans-serif" font-size="7.5"
+                                    text-anchor="middle">Processing Ceiling</text>
+
+                                <path d="M135 52 L175 52" stroke="#FFA509" stroke-width="2" marker-end="url(#arrow)" />
+
+                                <rect x="180" y="30" width="115" height="45" rx="6" fill="#112E3D" stroke="#FFA509"
+                                    stroke-width="1.5" />
+                                <text x="237" y="50" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="8.5" font-weight="700" text-anchor="middle">Kafka Streams</text>
+                                <text x="237" y="64" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="7.5"
+                                    text-anchor="middle">Real-Time Flow</text>
+
+                                <rect x="25" y="105" width="270" height="90" rx="8" fill="#173B4D" />
+                                <text x="40" y="130" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="14" font-weight="800">5,000,000+</text>
+                                <text x="40" y="145" fill="#CBD5E1" font-family="'Inter', sans-serif"
+                                    font-size="8.5">Renewals / Day Capacity</text>
+
+                                <line x1="40" y1="160" x2="275" y2="160" stroke="#204C62" stroke-width="1" />
+
+                                <text x="40" y="180" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="10" font-weight="700">~10x Throughput Factor</text>
+                                <text x="200" y="180" fill="#FFA509" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="10" font-weight="700" text-anchor="end">Gatling Verified</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="projects.html" class="btn btn-primary">
+                    View all case studies
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Technology & Expertise Snapshot -->
+        <section class="section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Technology Snapshot</span>
+                    <h2>Technical depth across the modern stack.</h2>
+                    <p>Proven technologies selected for production reliability, scalability and fit to the
+                        problem domain.</p>
+                </div>
+
+                <div class="grid-3" style="gap: 1.5rem;">
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">Cloud Platforms</div>
+                        <div class="tech-tile-desc">AWS (S3, SQS, RDS, Lambda, IAM), Azure Functions & APIM</div>
+                    </div>
+
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">Event Streaming</div>
+                        <div class="tech-tile-desc">Apache Kafka, Kafka Streams, Kafka Connect, Event Sourcing</div>
+                    </div>
+
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">Architecture Patterns</div>
+                        <div class="tech-tile-desc">Microservices, CQRS, Domain-Driven Design (DDD), Serverless</div>
+                    </div>
+
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">Data Estates</div>
+                        <div class="tech-tile-desc">MongoDB, PostgreSQL, DynamoDB, Oracle, DB2 Zero-Loss Migration</div>
+                    </div>
+
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">Security & Identity</div>
+                        <div class="tech-tile-desc">OKTA, RBAC, Dual-Account IAM Topologies, OAuth2, OpenID</div>
+                    </div>
+
+                    <div class="tech-tile">
+                        <div class="tech-tile-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path
+                                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="tech-tile-name">AI & Languages</div>
+                        <div class="tech-tile-desc">Python, TensorFlow, Java, Spring Boot, TypeScript, React, Gatling
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insights / Blog Section -->
+        <section class="container">
+            <div class="section-header">
+                <span class="eyebrow">Engineering Insights</span>
+                <h2>Perspectives from active delivery.</h2>
+                <p>Technical notes on architecture decisions, legacy migration and AI adoption &mdash; written
+                    from direct experience in production systems.</p>
+            </div>
+
+            <div class="grid-3 mb-3">
+                <div class="blog-card">
+                    <div class="blog-thumb">
+                        <svg width="100%" height="100%" viewBox="0 0 200 120" fill="none">
+                            <rect width="200" height="120" fill="#112E3D" />
+                            <circle cx="60" cy="60" r="30" stroke="#FFA509" stroke-width="2" stroke-dasharray="4,4" />
+                            <circle cx="140" cy="60" r="30" stroke="#38BDF8" stroke-width="2" />
+                            <path d="M90 60 L110 60" stroke="#FFA509" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta-bar">
+                            <span class="blog-category">Cloud & Architecture</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3>Why Event Sourcing Isn't Just for Complex Domains</h3>
+                        <p>A practical look at when CQRS and event sourcing genuinely earn their complexity &mdash; and
+                            when a simpler pattern will serve better.</p>
+                        <a href="blog.html" class="btn-link">Read article <svg width="14" height="14"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-thumb">
+                        <svg width="100%" height="100%" viewBox="0 0 200 120" fill="none">
+                            <rect width="200" height="120" fill="#081720" />
+                            <rect x="30" y="35" width="50" height="50" rx="4" fill="#173B4D" stroke="#94A3B8" />
+                            <rect x="120" y="35" width="50" height="50" rx="4" fill="#173B4D" stroke="#FFA509"
+                                stroke-width="2" />
+                            <path d="M80 60 L120 60" stroke="#FFA509" stroke-width="2" stroke-dasharray="3,3" />
+                        </svg>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta-bar">
+                            <span class="blog-category">Data & Migration</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3>Migrating Off DB2 Without Losing a Single Record</h3>
+                        <p>What a zero-loss legacy-to-NoSQL migration actually requires: schema design, validation
+                            tooling, and the discipline to prove it before cutover.</p>
+                        <a href="blog.html" class="btn-link">Read article <svg width="14" height="14"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-thumb">
+                        <svg width="100%" height="100%" viewBox="0 0 200 120" fill="none">
+                            <rect width="200" height="120" fill="#112E3D" />
+                            <circle cx="100" cy="60" r="25" fill="#173B4D" stroke="#FFA509" stroke-width="1.5" />
+                            <line x1="100" y1="20" x2="100" y2="35" stroke="#FFA509" stroke-width="2" />
+                            <line x1="100" y1="85" x2="100" y2="100" stroke="#FFA509" stroke-width="2" />
+                            <line x1="60" y1="60" x2="75" y2="60" stroke="#FFA509" stroke-width="2" />
+                            <line x1="125" y1="60" x2="140" y2="60" stroke="#FFA509" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta-bar">
+                            <span class="blog-category">AI & Machine Learning</span>
+                            <span class="blog-read-time">4 min read</span>
+                        </div>
+                        <h3>What AI-Assisted Engineering Tooling Changes</h3>
+                        <p>A grounded assessment of where tools like GitHub Copilot and Claude Code genuinely change
+                            delivery, based on introducing them into a live engineering team.</p>
+                        <a href="blog.html" class="btn-link">Read article <svg width="14" height="14"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="blog.html" class="btn btn-secondary">View all articles <svg width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer with Pre-Footer CTA -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- High Impact Final CTA Banner -->
+            <div class="footer-cta-banner">
+                <div class="footer-cta-content">
+                    <h3>Ready to discuss your modernisation programme?</h3>
+                    <p>Speak directly with our senior technical team about your architecture roadmap and how
+                        CloudWhiz can support delivery.</p>
+                </div>
+                <div>
+                    <a href="contact-us.html" class="btn btn-orange">
+                        Start a conversation
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo.svg" alt="CloudWhiz Logo"
+                        style="height: 40px; filter: brightness(0) invert(1);">
+                    <p>A technology consulting and engineering partner specialising in cloud transformation, software
+                        engineering, AI adoption and data modernisation.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="projects.html">Work / Projects</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Cloud Modernisation</a></li>
+                        <li><a href="services.html">Software Engineering</a></li>
+                        <li><a href="services.html">Artificial Intelligence</a></li>
+                        <li><a href="services.html">Data & Integration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact Details</h4>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        <a href="tel:xxxxxxxxxx">xxxxxxxxxx</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <a href="mailto:info@cloudwhiz.co.uk">info@cloudwhiz.co.uk</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>19 Grosvenor Road, Hounslow West, TW3 3ER</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 CloudWhiz Ltd. All rights reserved. (Company No. 14619113)</div>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#" style="color: #94A3B8;">Privacy Policy</a>
+                    <a href="#" style="color: #94A3B8;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

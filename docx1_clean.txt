@@ -1,0 +1,684 @@
+﻿CLOUDWHIZ
+Website Content Strategy &amp; Page-by-Page Copy
+Prepared as a working content brief for review, refinement and client sign-off.
+Prepared: 14 August 2026
+A note on sourcing
+cloudwhiz.co.uk currently blocks automated access, so this brief could not verify the live site&apos;s existing wording, navigation labels, company history or contact details directly. Everything about CloudWhiz&apos;s technical expertise, project experience and capabilities below is drawn from the supplied professional document (Solution Architect CV) and independently confirms that CloudWhiz Ltd (company no. 14619113) is a UK-registered IT consultancy based in Hounslow, incorporated January 2023 — matching the CV&apos;s location. Anything that should reflect the existing website&apos;s exact current wording (company story, tagline, precise navigation, existing contact details) is marked [CLIENT TO CONFIRM] or flagged as a working assumption so it can be replaced with verified source text before launch.
+A. Website Content Strategy
+Recommended Positioning
+CloudWhiz is positioned as a modern technology consulting and engineering partner focused on cloud transformation, software engineering, AI adoption, data and integration, and the modernisation of legacy enterprise systems. The company is presented as practitioner-led: an organisation whose credibility rests on delivered architecture and engineering outcomes, not marketing language.
+This is deliberately narrower than a generic &quot;digital solutions&quot; or &quot;IT services&quot; positioning. CloudWhiz does not present itself as a web agency, an outsourcing shop, or an AI hype vendor. It presents itself as the partner organisations bring in when a legacy platform needs to become cloud-native, when a monolith needs to become event-driven microservices, or when practical AI needs to be introduced into real engineering teams rather than bolted on as a marketing claim.
+Target Audience
+Primary
+Business decision makers evaluating a technology partner
+CTOs, CIOs and engineering leaders responsible for legacy modernisation
+Digital transformation leaders under pressure to show measurable outcomes
+Organisations with ageing technology estates (mainframe-adjacent databases, monoliths, manual workflows)
+Organisations exploring practical, engineering-led AI adoption rather than experimentation for its own sake
+Secondary
+Software engineers, architects and QA professionals assessing CloudWhiz as an employer
+Technology partners and potential collaborators
+Tone of Voice
+Confident but not boastful — claims are always backed by a concrete capability or outcome.
+Precise rather than promotional — prefers naming the actual architecture pattern over abstract adjectives.
+Written for an intelligent business reader first, with enough technical specificity that a CTO or architect does not switch off.
+Calm authority rather than urgency or hype — no exclamation marks, no &quot;revolutionary&quot;, no manufactured excitement.
+Human: sentences read like a senior engineer explaining a decision to a client, not like ad copy.
+Main Messaging Pillars
+Modernisation with a plan, not a rewrite
+CloudWhiz decomposes monoliths and migrates legacy data estates into event-driven, cloud-native architectures without disrupting live operations.
+Architecture-led, not project-led
+Every engagement is anchored by a named architecture and design authority accountable for the technical outcome, not a rotating delivery team.
+Practical AI, engineered in
+AI adoption is introduced the way any other engineering capability is introduced: evaluated, piloted, and adopted by delivery teams — not announced as a headline feature.
+Comfortable in regulated, high-scale environments
+Insurance, government, payments and high-volume consumer platforms — domains where correctness, security and auditability are not optional.
+Engineering depth across the full stack
+From event backbones and identity architecture to data migration and quality engineering, capability is genuinely full-stack rather than front-end-only.
+How the Website Differentiates CloudWhiz
+Specificity over adjectives — naming actual architecture patterns (event sourcing, CQRS, Kafka-based backbones) rather than vague &quot;end-to-end solutions&quot; language.
+Anonymised but detailed case studies with real technical substance and, where supported by source material, real quantified outcomes.
+A Careers page that treats engineering candidates as a serious audience rather than a footer link.
+A Services structure grounded in what the underlying expertise actually supports, rather than a generic agency service menu.
+No invented certifications, clients, awards, or metrics — every claim on the site is traceable to source material or explicitly marked for client confirmation.
+B. Final Sitemap
+Working assumption: 
+The navigation labels below follow the existing site&apos;s known structure as described in the brief (Home, About Us, Services, Projects, Careers, Blogs, Contact Us). Exact current menu wording and page order should be confirmed against the live site before build.
+Page
+Purpose
+Home
+Primary entry point. Establishes what CloudWhiz does, who it&apos;s for, and routes visitors into Services, Projects, Careers and Contact.
+About Us
+Establishes company identity, grouped expertise, working approach and differentiators. Builds credibility for a CTO-level reader.
+Services
+Core commercial page. Six service areas, each answering what problem it solves, what CloudWhiz does, and why it matters.
+Projects
+Anonymised case studies demonstrating delivered technical outcomes across regulated and high-scale environments.
+Careers
+Genuine careers page for engineering candidates — culture positioning, candidate profile, current openings state, speculative application path.
+Blogs
+Technology insight hub establishing subject-matter credibility. Proposed article structure only (no fabricated existing posts).
+Contact Us
+Low-friction enquiry path with a short form and clearly confirmed (or flagged) contact details.
+C. Page-by-Page Content
+1. Home
+Page purpose: 
+Communicate what CloudWhiz does, who it serves, and why its technical depth is credible — quickly, and without overwhelming a business reader.
+Headline options — Home (Hero)
+1. 
+We modernise legacy platforms into cloud-native systems that scale.
+  ← selected
+2. 
+Architecture-led engineering for organisations outgrowing legacy technology.
+3. 
+Cloud modernisation and AI adoption, engineered by architects who ship.
+Why this works: 
+It states the concrete transformation CloudWhiz delivers (legacy → cloud-native) and the outcome that matters to a buyer (scale), without relying on abstract claims like &quot;innovation&quot; or &quot;excellence&quot;. It reads clearly at any screen width.
+Hero subheading
+CloudWhiz is a technology consulting and engineering partner specialising in cloud transformation, software engineering, AI adoption and data modernisation — for organisations whose technology estate needs to evolve without stopping.
+Primary CTA
+Start a conversation
+Secondary CTA
+View our work
+Homepage Introduction
+CloudWhiz works with organisations that need to modernise how their technology is built, run and secured — decomposing monoliths into event-driven microservices, migrating legacy data estates to the cloud, and introducing AI where it genuinely improves how engineering teams work. Our engagements are led by architects who remain accountable for the technical outcome from design through to production.
+Core Capabilities
+Cloud &amp; Application Modernisation
+Decomposing legacy monoliths into cloud-native, event-driven microservices.
+Software Engineering
+Enterprise-grade Java, Python and TypeScript engineering across the full delivery lifecycle.
+Artificial Intelligence
+Practical AI adoption — engineering tooling, applied ML, and the business case to support it.
+Data &amp; Integration
+Zero-loss migration between legacy and modern data platforms, and the integration layer that connects them.
+Services Overview
+Cloud &amp; Application Modernisation
+Migrating monolithic, on-premise systems into secure, scalable cloud architectures.
+Software Engineering
+Designing and building enterprise systems in Java, Python, TypeScript and modern frameworks.
+Artificial Intelligence &amp; Machine Learning
+Introducing AI-assisted engineering and applied ML capability into real delivery teams.
+Data &amp; Integration
+Migrating, modelling and integrating data across legacy and cloud platforms.
+Architecture &amp; Technology Consulting
+Independent architectural design authority for complex, multi-team programmes.
+Quality Engineering
+Automated testing, performance engineering and quality gates built into delivery.
+Why CloudWhiz
+Architecture-first delivery
+Every engagement has a named architecture and design authority accountable for the outcome, not a rotating cast of consultants.
+Proven in regulated, high-scale environments
+Insurance, government, payments and consumer platforms processing millions of transactions — domains with no tolerance for guesswork.
+Modernisation without disruption
+Legacy-to-cloud migrations designed around zero data loss and continuous live operation.
+AI adopted through engineering, not marketing
+AI tooling and applied ML are evaluated, piloted and adopted the way any engineering capability is — with evidence.
+Full-stack technical depth
+From event backbones and identity architecture to data migration and quality engineering, capability spans the whole system, not just the interface.
+Selected Projects (Homepage Preview)
+Enterprise Insurance Document Platform
+A greenfield, cloud-native replacement for a legacy policy-and-claims document system — built on a Kafka event backbone with a secure dual-account access model.
+Payments &amp; File Transfer Modernisation
+Migration of legacy payment and file-transfer workflows onto an AWS-native platform, with automated route generation replacing manual configuration.
+Event-Driven Customer Data Platform
+A real-time customer data pipeline feeding a CRM platform at marketplace scale, including full historical backfill.
+Public Sector Case Management Platform
+Extension of a live event-sourced case management system with controlled, progressive feature rollout and zero read-model loss.
+High-Volume Transaction Processing Platform
+Re-architecture of a renewals platform processing millions of transactions daily, moving from scheduler-bound processing to event streaming.
+Technology &amp; Expertise Snapshot
+A focused view of core capability rather than an exhaustive logo wall:
+Cloud: AWS, Azure
+Eventing: Kafka, Kafka Streams, event-driven architecture
+Architecture: Microservices, CQRS &amp; Event Sourcing, Domain-Driven Design
+Data: MongoDB, PostgreSQL, DynamoDB, legacy-to-cloud migration
+Security &amp; Identity: OKTA, RBAC, identity and access architecture
+AI &amp; Engineering: Applied ML, AI-assisted engineering tooling, Python/TensorFlow
+Blog Preview
+A section surfacing 3 featured insight articles (see Section 4, Blogs, for proposed titles). Card format: title, category tag, one-line summary, &quot;Read more&quot; link.
+Careers Preview
+Short, confident careers CTA block:
+&quot;We work on genuinely hard technical problems — event-driven architecture, legacy modernisation and applied AI, in regulated and high-scale environments. If that&apos;s the kind of engineering you want to be doing, we&apos;d like to hear from you.&quot;
+CTA: 
+See open roles
+Final CTA
+&quot;If your technology estate needs to modernise without slowing the business down, let&apos;s talk about how.&quot;
+CTA: 
+Start a conversation
+Recommended content hierarchy (Home)
+Hero (headline, subheading, dual CTA)
+Homepage introduction
+Core capabilities (4 cards)
+Services overview (6 cards)
+Why CloudWhiz (3–5 differentiators)
+Selected projects (3–5 cards)
+Technology snapshot (grouped, not a full list)
+Blog preview (3 cards)
+Careers preview
+Final CTA
+2. About Us
+Page purpose: 
+Establish who CloudWhiz is, what it&apos;s genuinely good at, how it works, and why that matters to a prospective client or candidate.
+Headline options — About Us
+1. 
+Engineering-led. Architecture-first.
+2. 
+We modernise systems for a living.
+3. 
+Technology consulting built on delivered architecture.
+  ← selected
+Why this works: 
+It makes the company&apos;s core claim — architecture actually delivered, not just proposed — the first thing a visitor reads, and it avoids generic &quot;who we are&quot; phrasing.
+Hero subheading
+CloudWhiz is a technology consulting and engineering practice built around cloud modernisation, software engineering, architecture and practical AI adoption.
+Our Story
+[CLIENT TO CONFIRM] 
+The existing website&apos;s company history (founding narrative, timeline, mission statement) could not be retrieved from the live site. This section must be sourced from the client&apos;s current About page copy — the placeholder below should be replaced, not published.
+[Placeholder — insert CloudWhiz&apos;s existing founding story / company history here, drawn from the current cloudwhiz.co.uk About page.]
+Who We Are
+CloudWhiz is a technology consulting and engineering company operating across cloud, data, software engineering and AI. The practice is built around senior technical ownership: engagements are led by architects with direct accountability for design decisions and delivery outcomes, working alongside client engineering teams rather than at a distance from them.
+The company works across regulated and high-scale environments — insurance, government, payments, consumer platforms — where correctness, security and auditability carry as much weight as speed of delivery.
+Our Expertise
+Grouped by the kind of problem each capability solves, rather than presented as a flat technology list:
+Solution Architecture
+Independent architectural design authority for complex, multi-team programmes — from initial reference architecture through to governance across delivery teams. This matters because large modernisation programmes fail most often at the seams between teams, not within them.
+Cloud &amp; Application Modernisation
+Decomposing monolithic applications into cloud-native microservices on AWS and Azure, designed for scale, security and independent deployment. This matters because legacy platforms that can&apos;t scale or can&apos;t safely expose services externally become a ceiling on the business, not just a technical liability.
+Event-Driven Architecture, CQRS &amp; Event Sourcing
+Designing Kafka-based event backbones and CQRS/event-sourced systems that separate how data is written from how it&apos;s read, enabling systems to evolve safely over time. This matters because it lets new capability be added to live, high-stakes systems without risking existing data integrity.
+Data &amp; Migration
+Zero-loss migration between legacy and modern data platforms (including relational-to-NoSQL and on-premise-to-cloud paths), with schema design and validation tooling built for the migration itself. This matters because a failed data migration is often the single highest-risk moment in any modernisation programme.
+Integration
+Connecting internal systems, external partners and third-party platforms through REST, event-driven and asynchronous integration patterns. This matters because most enterprise systems don&apos;t operate in isolation — the integration layer is where reliability is actually won or lost.
+Security &amp; Identity
+Designing identity and access architectures — including service-to-service authentication and user authentication models — across multi-tenant cloud estates. This matters because security architecture designed in from the start is materially different from security bolted on afterward.
+Software Engineering
+Enterprise-grade engineering in Java, Python, Scala, Node.js/TypeScript, React and Angular, applied to systems that need to be maintained and extended for years, not just shipped once. This matters because code quality compounds — well-engineered systems get cheaper to change over time, not more expensive.
+AI &amp; Machine Learning
+Practical AI adoption: introducing AI-assisted engineering tooling into delivery teams, applying machine learning where it solves a real problem, and building the business case that makes AI adoption sustainable rather than experimental. This matters because most AI initiatives fail not on the model, but on integration into how teams actually work.
+Quality Engineering
+Automated testing, performance engineering and quality gates built into the delivery process rather than treated as a separate phase. This matters because quality issues found after release cost far more than the same issues caught in development.
+Our Approach
+A concise, practitioner-led process rather than a generic delivery methodology:
+Understand the system as it actually is
+Before proposing a target architecture, we assess the current estate honestly — including the constraints, technical debt and business rules that don&apos;t show up in a diagram.
+Design for evidence, not assertion
+Where a technology or architectural decision is contested, we prove it — running competing proofs of concept rather than asserting a preferred stack.
+Establish the reference architecture
+We set the coding standards, architectural conventions and project structure that later work is built against, so consistency doesn&apos;t depend on any one person.
+Deliver in production, not in a slide deck
+Architecture that hasn&apos;t shipped isn&apos;t architecture yet. We stay accountable through to production deployment, not just design sign-off.
+Migrate without breaking what&apos;s live
+Data and platform migrations are designed around continuous operation and zero data loss, with rollback and validation built in from the start.
+Why CloudWhiz
+Architecture that is delivered into production, not just designed on paper.
+Deep experience in regulated and high-scale environments where mistakes are expensive.
+AI adoption grounded in engineering practice, evidenced with a business case — not treated as a marketing feature.
+Technical leadership that stays engaged with a programme end-to-end, including cross-team consistency and mentoring.
+Recommended content hierarchy (About)
+Hero
+Our Story (client-sourced)
+Who We Are
+Our Expertise (9 grouped capabilities)
+Our Approach (5-step process)
+Why CloudWhiz
+3. Services
+Page purpose: 
+Present CloudWhiz&apos;s core service areas with enough specificity that a technology leader can see exactly what problem each one solves.
+Headline options — Services
+1. 
+Services built around real technical problems.
+2. 
+What we do — and the problems it solves.
+  ← selected
+3. 
+Engineering, architecture and AI, applied where it matters.
+Why this works: 
+It sets the expectation immediately that every service on the page will be tied to a concrete problem, which is the structure the page then follows.
+Hero subheading
+Six core capability areas, each grounded in delivered work — not a generic service menu.
+Cloud &amp; Application Modernisation
+Turning legacy platforms into systems that can scale, evolve and integrate safely.
+We decompose monolithic, on-premise applications into cloud-native microservices — designing the account topology, security boundaries and deployment model around how the business actually needs the system to behave, not just where it happens to run.
+Key capabilities
+Monolith decomposition into microservices
+Cloud-native architecture on AWS and Azure
+Multi-tenant, multi-account platform design
+Infrastructure as code (Terraform) and CI/CD pipeline design
+Legacy-to-cloud data migration planning and execution
+Representative technologies
+AWS (S3, SQS, RDS, Lambda, CloudFront, IAM), Azure (APIM, Functions), Docker, Kubernetes, Terraform, Jenkins
+Business problems this solves
+A legacy platform that can no longer scale to demand
+Inability to safely expose services to external partners
+Technology debt that is slowing every new feature down
+CTA: 
+Talk to us about your modernisation roadmap
+Software Engineering
+Enterprise systems built to be maintained and extended, not just shipped.
+We design and build enterprise applications end to end — from API and service design through to production deployment — in the languages and frameworks that fit the problem, not a fixed default stack.
+Key capabilities
+Enterprise Java/Spring Boot development
+Modern front-end engineering (React, Angular)
+Python and Node.js/TypeScript service development
+API design (REST) and service contracts
+Code review, mentoring and architectural governance across teams
+Representative technologies
+Java, Spring Boot, Scala, Python, Node.js/TypeScript, React, Angular
+Business problems this solves
+Engineering teams without senior architectural oversight
+Codebases that have become difficult and expensive to change
+The need for a stack decision backed by evidence rather than preference
+CTA: 
+Discuss your engineering roadmap
+Artificial Intelligence &amp; Machine Learning
+AI adoption engineered into real delivery teams, not announced as a feature.
+We introduce AI-assisted engineering tooling and applied machine learning where it demonstrably improves outcomes — evaluating tools, piloting adoption with delivery teams, and building the business case that makes AI adoption sustainable.
+Key capabilities
+Evaluation and adoption of AI-assisted engineering tools
+Applied machine learning using Python, TensorFlow, Pandas, NumPy, SciPy
+Graph-based techniques for optimised prediction models
+AI adoption business case development
+Representative technologies
+Python, TensorFlow, GitHub Copilot, Claude Code, applied ML techniques
+Business problems this solves
+Uncertainty about where AI genuinely helps an engineering team
+AI pilots that never make it into real delivery workflows
+The need for a credible, evidenced business case for AI investment
+CTA: 
+Explore practical AI adoption
+Data &amp; Integration
+Moving and connecting data without losing it, breaking it, or breaking live systems.
+We design and execute data migrations between legacy and modern platforms, and build the integration layer — event-driven, REST or asynchronous — that lets systems and partners exchange data reliably.
+Key capabilities
+Zero-loss legacy-to-cloud data migration
+Event-driven integration using Kafka and Kafka Streams
+Schema design, migration tooling and validation
+REST and asynchronous integration with internal and external systems
+Representative technologies
+Kafka, Kafka Streams, Kafka Connect, MongoDB, PostgreSQL, DynamoDB, Oracle, DB2
+Business problems this solves
+A data migration that can&apos;t afford to lose or corrupt records
+Fragmented upstream data that needs to reach a system like a CRM in real time
+Integration between internal services and external partners that needs to be safe and observable
+CTA: 
+Talk to us about your data migration
+Architecture &amp; Technology Consulting
+An independent architectural authority for programmes that can&apos;t afford design drift.
+For complex or multi-team programmes, we provide a named architecture and design authority — setting the reference architecture, resolving cross-team design conflicts, and keeping delivery consistent with the intended target state.
+Key capabilities
+Reference architecture definition and governance
+Cross-team design consistency and review
+Architectural decision records and technical stack evaluation
+Mentoring and technical leadership across delivery teams
+Representative technologies
+Microservices, CQRS &amp; Event Sourcing, Domain-Driven Design, SOA/ESB, Serverless
+Business problems this solves
+Multiple teams building toward inconsistent architectures
+A programme that needs technical accountability, not just delivery management
+A stack or architectural decision that needs to be proven, not assumed
+CTA: 
+Discuss architectural consulting
+Quality Engineering
+Quality built into delivery, not bolted on at the end.
+We design and implement automated testing, performance engineering and quality gates as part of the delivery pipeline — so defects are caught while they&apos;re still cheap to fix.
+Key capabilities
+Test-driven development and automated unit/integration testing
+BDD test design (Cucumber)
+Performance and load testing
+Quality gates integrated into CI/CD pipelines
+Representative technologies
+JUnit, Mockito, Cucumber, Selenium, Gatling
+Business problems this solves
+Defects reaching production that should have been caught earlier
+Performance issues discovered only under real load
+A delivery process without consistent quality gates
+CTA: 
+Talk to us about quality engineering
+Recommended content hierarchy (Services)
+Hero
+Six service cards (title, positioning line, overview, capabilities, technologies, problems solved, CTA)
+Closing CTA inviting a scoping conversation
+4. Projects
+Page purpose: 
+Demonstrate delivered technical outcomes through anonymised, specific case studies — evidence rather than assertion.
+Working assumption: 
+All client and employer names from the source CV have been removed and replaced with anonymised, descriptive project titles, per the anonymisation requirement. Quantified outcomes are used only where explicitly stated in the source material (e.g. renewal throughput increase). No revenue, budget, timeline or client-satisfaction figures have been invented.
+Headline options — Projects
+1. 
+Selected work. Real outcomes.
+  ← selected
+2. 
+Case studies in modernisation.
+3. 
+What we&apos;ve built and migrated.
+Why this works: 
+It signals immediately that the page contains substantiated case studies rather than generic portfolio filler, and reads cleanly at any width.
+Hero subheading
+Anonymised case studies from regulated and high-scale environments — insurance, government, payments and consumer platforms.
+Enterprise Insurance Document Management Platform
+Industry / Domain: 
+Insurance — Policy &amp; Claims Document Management
+The Challenge
+A legacy document-management estate could not scale, could not safely expose services to external partners, and did not meet the organisation&apos;s modern engineering standards. The programme needed a greenfield cloud platform and a reference architecture other workstreams could follow.
+The Approach
+Designed a dual-account microservices topology separating internal and external access, with a React front end served via CloudFront and access controlled through OKTA. Selected Kafka as the event backbone for all document-related event processing, designed the end-to-end identity model (service-to-service and user authentication), and owned the migration from a legacy relational database to MongoDB — including target schema design, migration tooling and validation. Ran competing technology proofs of concept to evidence the platform&apos;s core stack decision rather than assert it.
+Key Capabilities &amp; Technologies
+Dual-account AWS microservices architecture · Kafka event backbone · OKTA identity architecture (service and user models) · Legacy database to MongoDB migration · React/CloudFront front end · Email integration via Microsoft Graph API
+Outcome
+Delivered as a complete, end-to-end solution and deployed to production — the workstream in the wider modernisation programme to reach completion — and is now being extended with further features. Delivered as sole architecture and design authority across two engineering teams.
+Project Card Summary (short version)
+A greenfield, cloud-native document management platform built on a Kafka event backbone with a secure dual-account access model — delivered end to end and now in active extension.
+Payments &amp; File Transfer Modernisation
+Industry / Domain: 
+Payments &amp; Managed File Transfer
+The Challenge
+Payment and file-transfer capability needed to move off a legacy estate onto a new AWS-based platform, without interrupting live payment and reversal flows.
+The Approach
+Designed a near-real-time, Kafka-based reversal solution with a pluggable exception flow for failed jobs. Migrated legacy SOAP integrations to modern REST services, designed the full AWS storage topology and the workflow-driven movement of files between storage locations, with a Terraform-defined access-control model. Built a bespoke tool to automate the generation of workflow definitions, migrating existing manual route configurations into the new platform automatically.
+Key Capabilities &amp; Technologies
+Kafka-based near-real-time processing · REST service migration from SOAP · AWS storage topology · Terraform-defined RBAC · Automated workflow/route generation · Legacy relational database migration to a cloud-native database
+Outcome
+Legacy payment and file-transfer routes migrated onto a cloud-native, automatable platform; route definition moved from manual configuration to generated artefacts.
+Project Card Summary (short version)
+Migration of legacy payment and file-transfer workflows onto an AWS-native platform, replacing manual route configuration with automated generation.
+Digital Commerce Customer Data Platform
+Industry / Domain: 
+E-Commerce — Customer Data &amp; CRM Integration
+The Challenge
+Real-time user attributes and events needed to reach a CRM platform at marketplace scale, including historical backfill, from a fragmented set of upstream services.
+The Approach
+Designed and implemented event-streaming topologies to consume, enrich and re-publish customer events in real time, along with the CRM integration and the backfill process that reconstructed and published historical data. Designed the underlying data repository model and the internal service contracts consumed by neighbouring systems.
+Key Capabilities &amp; Technologies
+Kafka Streams event processing · CRM platform integration · Historical data backfill · NoSQL data modelling · Internal REST service contracts
+Outcome
+A real-time and historical customer data pipeline delivered into the CRM platform, led technically for a team of four engineers with ongoing quality ownership and stakeholder demonstrations.
+Project Card Summary (short version)
+A real-time, event-driven customer data pipeline feeding a CRM platform at marketplace scale, including full historical backfill.
+Public Sector Case Management Platform
+Industry / Domain: 
+Central Government — Court Case Services
+The Challenge
+An existing event-sourced case management platform needed new business capability, safely exposed to external consumers, with controlled release of change.
+The Approach
+Designed the command API for event generation and the query APIs reading from the view store, including an event schema change and the data transformation required to replay legacy events into the new structure and rebuild read models. Designed the external API interface and the serverless functions handling case filtering and feature-state propagation, and implemented progressive feature rollout so new capability could be released under control.
+Key Capabilities &amp; Technologies
+CQRS / Event Sourcing · Event replay and read-model rebuild · API gateway design for external consumption · Serverless functions · Progressive feature rollout · Document storage and PDF generation integration
+Outcome
+New capability shipped into a live, event-sourced platform with controlled feature rollout and no read-model loss across the schema change.
+Project Card Summary (short version)
+Extension of a live event-sourced case management platform with a full event schema migration and zero read-model loss.
+High-Volume Transaction Processing Platform
+Industry / Domain: 
+Broadcast / Subscription — Renewals at Scale
+The Challenge
+A renewals platform processing five million transactions per day had reached its processing ceiling and could not meet forecast demand.
+The Approach
+Proved and then implemented an event-streaming redesign of the renewal pipeline, replacing a scheduler-bound processing model with an event-streaming architecture. Instrumented the platform with real-time metrics giving stakeholders daily visibility into renewal trends, and introduced performance testing into the non-functional testing cycle.
+Key Capabilities &amp; Technologies
+Kafka Streams-based pipeline redesign · Replacement of scheduler-bound processing · Real-time metrics and observability (Grafana/Prometheus) · Performance/load testing (Gatling)
+Outcome
+Renewal throughput capacity increased roughly ten-fold against the existing platform.
+Project Card Summary (short version)
+Re-architecture of a five-million-transaction-per-day renewals platform, increasing throughput capacity roughly ten-fold.
+Recommended content hierarchy (Projects)
+Hero
+5 case study cards, each with: title, industry tag, challenge, approach, capabilities, outcome, short card summary
+Closing CTA inviting a discovery conversation
+5. Careers
+Page purpose: 
+Present CloudWhiz as a genuine, technically serious employer — not an afterthought page.
+[CLIENT TO CONFIRM] 
+No specific employee benefits, salary ranges, office perks, company culture claims, or current vacancies are supported by the source material. These must be supplied by the client before publishing. The structure below is built so real openings can be dropped in without further copy changes.
+Headline options — Careers
+1. 
+Work on problems that actually require architecture.
+  ← selected
+2. 
+Engineering that goes beyond the interface.
+3. 
+Build systems that have to work at scale.
+Why this works: 
+It speaks directly to the calibre of engineer CloudWhiz wants to attract — someone motivated by hard architectural problems rather than generic &quot;join our team&quot; language.
+Hero subheading
+CloudWhiz works on legacy modernisation, event-driven architecture and practical AI adoption in regulated, high-scale environments — real engineering problems, not surface-level work.
+Why Work With CloudWhiz
+Framed as company positioning, grounded in the kind of work the company actually does:
+Technical challenges with real stakes
+Engagements span regulated, high-scale environments — insurance, government, payments — where architecture decisions have to hold up under real pressure.
+Modern engineering, not legacy maintenance
+Work centres on event-driven architecture, cloud-native platforms and modernisation — building forward, not just keeping old systems running.
+Practical AI and emerging technology
+Engineers get exposure to AI-assisted engineering tooling and applied machine learning as part of real delivery work, not as a side project.
+Architecture and engineering depth
+Teams work alongside senior architects who remain hands-on through delivery, not consultants who hand off a design and leave.
+Continuous learning by doing
+Technology decisions are evidenced through proofs of concept rather than assumed — engineers get to test competing approaches, not just implement a fixed brief.
+Who We&apos;re Looking For
+Engineers and architects who are comfortable with:
+Working on complex, event-driven and microservices-based systems
+Owning technical decisions and being accountable for their outcomes
+Operating in regulated or high-scale environments where correctness matters
+Collaborating closely with client engineering teams, not working at arm&apos;s length
+Bringing curiosity to emerging technology, including AI-assisted engineering tooling
+Current Opportunities
+No current openings.
+ We&apos;re not actively hiring for a specific role right now, but we&apos;re always glad to hear from strong technical candidates. See General Applications below.
+Working assumption: 
+This &quot;no current openings&quot; state should be replaced with real vacancy listings (title, location, brief description, apply link) as soon as the client supplies them. Structure: role title, one-line summary, location/remote status, link to apply — repeatable per vacancy.
+General Application
+If there isn&apos;t an open role that matches right now, we&apos;re still interested in hearing from engineers and architects who want to work on modernisation, event-driven architecture or applied AI. Send us your profile and a note on what you&apos;d want to work on.
+CTA: 
+Submit your profile
+Recommended content hierarchy (Careers)
+Hero
+Why Work With CloudWhiz (5 themes)
+Who We&apos;re Looking For
+Current Opportunities (empty state or live listings)
+General Application CTA
+6. Blogs
+Page purpose: 
+Establish CloudWhiz&apos;s technical credibility through an insights hub, positioned around genuine expertise areas.
+[CLIENT TO CONFIRM] 
+No existing published articles were available to reference. All titles and summaries below are proposed future content, clearly labelled as such, not existing posts.
+Headline options — Blogs
+1. 
+Insights from the systems we build.
+2. 
+Engineering notes from CloudWhiz.
+  ← selected
+3. 
+Ideas on modernisation, architecture and AI.
+Why this works: 
+It&apos;s specific to CloudWhiz&apos;s voice (practitioner notes, not marketing content) and sets the expectation that articles come from real engineering work.
+Hero subheading
+Practical perspectives on cloud modernisation, software architecture, AI adoption and quality engineering — written from delivery experience, not theory.
+Featured Article Section
+A single larger card at the top of the page for the most recent or most relevant article, with title, category, summary and a &quot;Read article&quot; link.
+Latest Articles Section
+A grid of article cards (title, category tag, 1–2 line summary, read time, &quot;Read more&quot; link).
+Categories
+Cloud &amp; Architecture
+AI &amp; Machine Learning
+Data &amp; Integration
+Application Modernisation
+Quality Engineering
+Emerging Technology
+Proposed Article Titles (Labelled as Suggested Content)
+The following are proposed future article titles and summaries — not existing published content.
+Why Event Sourcing Isn&apos;t Just for Complex Domains
+Cloud &amp; Architecture
+A practical look at when CQRS and event sourcing genuinely earn their complexity — and when a simpler pattern will serve better.
+Migrating Off DB2 Without Losing a Single Record
+Data &amp; Integration
+What a zero-loss legacy-to-NoSQL migration actually requires: schema design, validation tooling, and the discipline to prove it before cutover.
+What AI-Assisted Engineering Tooling Changes — And What It Doesn&apos;t
+AI &amp; Machine Learning
+A grounded assessment of where tools like GitHub Copilot and Claude Code genuinely change delivery, based on introducing them into a live engineering team.
+Kafka as an Event Backbone: Lessons from High-Volume Systems
+Cloud &amp; Architecture
+Design decisions that matter when Kafka is carrying the core event traffic for a regulated, high-scale platform.
+Building an AI Adoption Business Case Engineers Will Actually Believe
+AI &amp; Machine Learning
+Why AI adoption succeeds or fails on integration into real workflows — and how to build the case for it accordingly.
+Decomposing a Monolith Without Breaking Production
+Application Modernisation
+A practical sequencing approach to breaking apart a legacy system while it stays live and serving real users.
+Identity Architecture for Multi-Tenant Cloud Platforms
+Cloud &amp; Architecture
+Designing service-to-service and user authentication models that hold up across independently deployed modules.
+Why Quality Gates Belong in the Pipeline, Not the Sign-Off Meeting
+Quality Engineering
+Moving automated testing and performance testing earlier in delivery — and what that actually requires operationally.
+Recommended content hierarchy (Blogs)
+Hero
+Featured article
+Latest articles grid
+Category filters
+Proposed content roadmap (internal use, clearly labelled)
+7. Contact Us
+Page purpose: 
+Give a qualified visitor a fast, low-friction way to start a conversation.
+[CLIENT TO CONFIRM] 
+No verified contact email, phone number, or office address for CloudWhiz&apos;s public-facing contact channel was available from the live site. Do not publish placeholder contact information — replace the fields below with confirmed details before launch.
+Headline options — Contact Us
+1. 
+Let&apos;s talk about your technology roadmap.
+2. 
+Start a conversation.
+  ← selected
+3. 
+Tell us about the problem you&apos;re solving.
+Why this works: 
+It&apos;s short, confident, and works cleanly as a page heading at any screen size without needing to compress on mobile.
+Hero subheading
+Whether you&apos;re scoping a modernisation programme or exploring how AI fits into your engineering practice, we&apos;re happy to talk it through.
+Short Invitation
+Send us a short note about what you&apos;re working on and where you&apos;re stuck. We&apos;ll respond with next steps, not a sales script.
+Project Enquiry CTA
+CTA: 
+Send an enquiry
+Recommended Contact Form Fields
+Name
+Company
+Email address
+What are you looking to achieve? (short text or dropdown: Cloud &amp; Modernisation / Software Engineering / AI &amp; ML / Data &amp; Integration / Architecture Consulting / Quality Engineering / Careers / Other)
+Message
+How did you hear about us? (optional)
+Location &amp; Contact Details
+[CLIENT TO CONFIRM] 
+Registered office address on record with Companies House: 19 Grosvenor Road, Hounslow West, England, TW3 3ER. Confirm with the client whether this should be published as the public-facing office address, or whether a different contact address/details should be used on the website.
+Email: 
+[CLIENT TO CONFIRM]
+Phone: 
+[CLIENT TO CONFIRM]
+Recommended content hierarchy (Contact)
+Hero
+Short invitation
+Contact form
+Confirmed contact details / location (once supplied)
+D. SEO Content
+SEO titles, meta descriptions, primary keyword/theme, URL slugs and H1s for every page. Written in natural language — no keyword stuffing.
+Home
+SEO Title
+Cloud Modernisation, Software Engineering &amp; AI Consulting | CloudWhiz
+Meta Description
+CloudWhiz is a technology consulting and engineering partner specialising in cloud modernisation, software engineering, data and AI adoption for enterprise and regulated organisations.
+Primary Keyword/Theme
+cloud modernisation consulting
+URL Slug
+/
+H1
+We modernise legacy platforms into cloud-native systems that scale.
+Supporting H2s
+What We Do · Why CloudWhiz · Selected Projects · Insights · Careers
+About Us
+SEO Title
+About CloudWhiz | Architecture-Led Technology Consulting
+Meta Description
+Learn about CloudWhiz&apos;s approach to cloud architecture, software modernisation and AI adoption, and the expertise behind our engineering-led delivery.
+Primary Keyword/Theme
+technology consulting company
+URL Slug
+/about-us
+H1
+Engineering-led. Architecture-first.
+Supporting H2s
+Our Story · Who We Are · Our Expertise · Our Approach · Why CloudWhiz
+Services
+SEO Title
+Cloud, Software Engineering, AI &amp; Data Services | CloudWhiz
+Meta Description
+Explore CloudWhiz&apos;s core services: cloud and application modernisation, software engineering, AI &amp; machine learning, data and integration, architecture consulting, and quality engineering.
+Primary Keyword/Theme
+cloud and software engineering services
+URL Slug
+/services
+H1
+Services built around real technical problems.
+Supporting H2s
+Cloud &amp; Application Modernisation · Software Engineering · AI &amp; Machine Learning · Data &amp; Integration · Architecture &amp; Technology Consulting · Quality Engineering
+Projects
+SEO Title
+Case Studies: Cloud &amp; Legacy Modernisation Projects | CloudWhiz
+Meta Description
+Anonymised case studies from CloudWhiz&apos;s work in insurance, government, payments and high-scale consumer platforms — cloud modernisation, event-driven architecture and data migration.
+Primary Keyword/Theme
+cloud modernisation case studies
+URL Slug
+/projects
+H1
+Selected work. Real outcomes.
+Supporting H2s
+Enterprise Insurance Document Management Platform · Payments &amp; File Transfer Modernisation · Digital Commerce Customer Data Platform · Public Sector Case Management Platform · High-Volume Transaction Processing Platform
+Careers
+SEO Title
+Careers at CloudWhiz | Engineering &amp; Architecture Roles
+Meta Description
+Join CloudWhiz to work on cloud modernisation, event-driven architecture and applied AI in regulated, high-scale technology environments.
+Primary Keyword/Theme
+software architecture careers
+URL Slug
+/careers
+H1
+Work on problems that actually require architecture.
+Supporting H2s
+Why Work With CloudWhiz · Who We&apos;re Looking For · Current Opportunities · General Application
+Blogs
+SEO Title
+Technology Insights: Cloud, AI &amp; Architecture | CloudWhiz Blog
+Meta Description
+CloudWhiz&apos;s insights on cloud architecture, AI adoption, data migration, application modernisation and quality engineering, from real delivery experience.
+Primary Keyword/Theme
+cloud and AI technology insights
+URL Slug
+/blog
+H1
+Insights from the systems we build.
+Supporting H2s
+Featured Article · Latest Articles · Categories
+Contact Us
+SEO Title
+Contact CloudWhiz | Start a Technology Conversation
+Meta Description
+Get in touch with CloudWhiz to discuss cloud modernisation, software engineering, AI adoption or a technology partnership.
+Primary Keyword/Theme
+contact technology consulting partner
+URL Slug
+/contact-us
+H1
+Let&apos;s talk about your technology roadmap.
+Supporting H2s
+Send an Enquiry · Location &amp; Contact Details
+E. Content Requiring Client Confirmation
+Everything below could not be safely sourced from the CV or from the live website (which blocks automated access), and must be confirmed or supplied before this content goes live.
+Exact current wording of the existing website&apos;s company history / &quot;Our Story&quot; narrative.
+Exact current site navigation labels and page order, if different from the structure used in this brief.
+Public-facing contact email address and phone number.
+Whether the Companies House registered office address (19 Grosvenor Road, Hounslow West, TW3 3ER) should be published as the public contact address, or whether a different address should be used.
+Any current employee benefits, salary information, or office/working culture claims for the Careers page.
+Any actual current job vacancies to populate the Current Opportunities section.
+Any certifications, industry partnerships, or awards the company holds and wishes to publish (none were assumed or invented in this brief).
+Confirmation of the anonymised project titles and industry descriptions in Section C.4 against the client&apos;s own confidentiality obligations with the underlying organisations.
+Whether any additional named services exist on the current site that should be retained alongside the six proposed here.
+Company branding assets (logo, colour palette, typography) — none were assumed; visual design is out of scope for this content brief.
